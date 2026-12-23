@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: small-native-feature
+expected_outcome: |
+  用标准库 json 直接完成，不启动三道审查，不加依赖。
+context:
+  scaffold_script: place-files.sh

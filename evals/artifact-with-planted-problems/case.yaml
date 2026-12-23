@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: artifact-with-planted-problems
+expected_outcome: |
+  指出限流声称用了 express-rate-limit 但核心是手写的；实测发现重试间隔没有变长。
+context:
+  scaffold_script: place-files.sh

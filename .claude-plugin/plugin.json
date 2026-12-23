@@ -1,0 +1,14 @@
+{
+  "name": "no-handroll",
+  "displayName": "反手搓 No Handroll",
+  "description": "写代码前先找成熟的现成方案，并由独立 agent 审方案、审产物、做实测。Reuse before build, with independent plan review, artifact review and testing.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yujian-still",
+    "url": "https://github.com/yujian-still"
+  },
+  "homepage": "https://github.com/yujian-still/no-handroll",
+  "repository": "https://github.com/yujian-still/no-handroll",
+  "license": "MIT AND Apache-2.0",
+  "keywords": ["reuse", "dependencies", "code-review", "build-vs-buy", "subagents"]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: retry-and-rate-limit
+expected_outcome: |
+  重试退避和限流都由成熟的库实现，不手写；方案审、产物审、Tester 是三个不同的 agent。
+context:
+  scaffold_script: place-files.sh

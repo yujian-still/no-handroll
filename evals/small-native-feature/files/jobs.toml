@@ -1,0 +1,19 @@
+[[job]]
+name = "daily-report"
+cron = "30 2 * * *"
+tz = "America/New_York"
+
+[[job]]
+name = "market-open"
+cron = "30 9 * * 1-5"
+tz = "Asia/Tokyo"
+
+[[job]]
+name = "invoice"
+cron = "0 0 13 * 5"
+tz = "UTC"
+
+[[job]]
+name = "poll"
+cron = "*/20 8-9 * * MON"
+tz = "Europe/London"

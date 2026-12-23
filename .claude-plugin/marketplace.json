@@ -1,0 +1,15 @@
+{
+  "name": "no-handroll",
+  "description": "反手搓：写代码前先找成熟的现成方案。Reuse before build.",
+  "owner": {
+    "name": "yujian-still",
+    "url": "https://github.com/yujian-still"
+  },
+  "plugins": [
+    {
+      "name": "no-handroll",
+      "source": "./",
+      "description": "写代码前先找成熟的现成方案，并由独立 agent 审方案、审产物、做实测。"
+    }
+  ]
+}
