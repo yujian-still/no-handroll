@@ -37,7 +37,7 @@ npx skills add yujian-still/no-handroll -g -a claude-code
 # Codex 可选择其对应目标（先查看 npx skills add --help）
 ```
 
-**手动安装（Claude Code 或 Codex）**：从本仓库的已审阅版本取 `skills/no-handroll` 整个目录，复制到目标 agent 的个人或项目 Skill 目录。不覆盖已修改的本地版本。旧版本安装包见 [Releases](https://github.com/yujian-still/no-handroll/releases)。最新源码是当前分支，不把历史安装包当新版。
+**手动安装（Claude Code 或 Codex）**：从本仓库的已审阅版本取 `skills/no-handroll` 整个目录，复制到目标 agent 的个人或项目 Skill 目录。不覆盖已修改的本地版本。也可下载经校验的 [v1.1.0 安装包](https://github.com/yujian-still/no-handroll/releases/tag/v1.1.0)，解压后按下方方式安装。历史版本保留在 [Releases](https://github.com/yujian-still/no-handroll/releases)。
 
 ```bash
 # 在本仓库的本地副本中执行；如目标已存在，请先比较/备份
@@ -66,7 +66,7 @@ test ! -e ~/.agents/skills/no-handroll && cp -R skills/no-handroll ~/.agents/ski
 
 ## 用之前要知道
 
-- **慢，而且更费用量。** 完整流程多派至少 3 个 agent，多数任务要 20–45 分钟；从零新建项目时出现过约 85 分钟。
+- **完整流程更耗时，可能消耗更多额度。** 完整流程多派至少 3 个 agent，多数任务要 20–45 分钟；从零新建项目时出现过约 85 分钟。
 - **小任务不一定需要它。** 作者自测时，同一个模型不装本 skill，在两道小题里也主动用了成熟的库，结果同样正确，其中一道约 95 秒就做完了。它多出来的是选型证据和独立审查。
 - **不保证每次自动启用。** 重要的任务请直接点名。
 - **兼容性：** 1.0 版有 Claude Code 实测记录，1.1 版增加跨环境指导；尚无本版 Codex/其他 harness 的完整行为评测。没有独立 agent 时会明确标注未验证，高风险变更暂停。
@@ -101,6 +101,8 @@ mkdir -p dist && (cd skills && zip -r ../dist/no-handroll.skill no-handroll -x '
 ## 来源与许可证
 
 MIT，部分衍生内容保留 Apache-2.0 授权和原版权声明。参见 NOTICE 和许可证文件。
+
+反手搓思路受 [花色毛衣（pianoboy1）2026 年 12 月 18 日的讨论](https://linux.do/t/topic/3388032) 启发。具体实现与后续改进另有来源。
 
 流程和部分文字改编自 fanshoucuo、reuse-before-build、gsd-core、enowxcli、ECC、superpowers、gstack 和 compound-engineering-plugin。每个来源用在哪里、改了什么，见 [NOTICE.md](skills/no-handroll/NOTICE.md)。
 
